@@ -1,0 +1,1 @@
+Zde je odkaz k nápovědám na vybrané mody Hexxcoru.
